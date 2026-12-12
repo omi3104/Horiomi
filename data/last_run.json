@@ -1,115 +1,134 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T07:03:46.613792+00:00",
-  "topic": "World War I in 1917",
-  "topic_source": "on-this-day",
-  "topic_url": "https://en.wikipedia.org/wiki/World_War_I",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T07:03:01.422529+00:00",
+  "topic": "Star Wars: Knights of the Old Republic",
+  "topic_source": "wikipedia-top",
+  "topic_url": "https://en.wikipedia.org/wiki/Star_Wars%3A_Knights_of_the_Old_Republic",
   "seo_terms": [
-    "world war 1917 movie",
-    "world war 1 1917 reaction",
-    "world war one 1918",
-    "world war ii movies",
-    "world war ii",
-    "world war ii with tom hanks",
-    "world war iii",
-    "world war i"
+    "star wars knights of the old republic",
+    "star wars knights of the old republic remake",
+    "star wars knights of the old republic remake reveal trailer",
+    "star wars knights of the old republic gameplay",
+    "star wars knights of the old republic trailer",
+    "star wars knights of the old republic remake trailer"
   ],
-  "title": "Secret 1917 treaty that reshaped World War I front",
-  "hook": "A secret truce that reshaped the front in 1917",
-  "description": "A secret 1917 German-Soviet treaty quietly shifted the Western Front and changed the war's fate.\n\nSubscribe for more hidden war stories.\n#WorldWarI #1917 #SecretTreaty #History #historyfacts #shorts",
+  "title": "Star wars knights of the old republic mirrors Rome's Punic wars",
+  "hook": "Imagine the galaxy's oldest conflict echoing Rome's struggle against Carthage, a hidden truth behind KOTOR's lore.",
+  "description": "Discover how Star Wars Knights of the Old Republic secretly mirrors Rome's Punic wars in a dramatic historical twist.\n\nSubscribe now to uncover more secret histories hidden in your favorite sci-fi sagas and the truth.\n#StarWars #KOTOR #History #RomanEmpire #Gaming #historyfacts #shorts",
   "tags": [
-    "World War I",
-    "1917",
-    "German Soviet treaty",
-    "Eastern Front",
-    "cryptography",
-    "Room 40",
-    "Lloyd George",
-    "Krakow",
-    "Kerensky Offensive",
-    "world war 1917 movie",
-    "world war 1 1917 reaction",
-    "world war one 1918",
-    "world war ii movies",
-    "world war ii",
-    "world war ii with tom hanks"
+    "Star Wars",
+    "Knights of the Old Republic",
+    "Roman history",
+    "Punic Wars",
+    "gaming history",
+    "sci-fi lore",
+    "star wars knights of the old republic",
+    "star wars knights of the old republic remake",
+    "star wars knights of the old republic remake reveal trailer",
+    "star wars knights of the old republic gameplay",
+    "star wars knights of the old republic trailer",
+    "star wars knights of the old republic remake trailer",
+    "history",
+    "history facts",
+    "historical facts"
   ],
   "hashtags": [
-    "#WorldWarI",
-    "#1917",
-    "#SecretTreaty",
+    "#StarWars",
+    "#KOTOR",
     "#History",
+    "#RomanEmpire",
+    "#Gaming",
     "#historyfacts",
     "#shorts"
   ],
   "beats": [
     {
-      "say": "In February, German diplomats whispered a clandestine offer to the Soviets, promising land for peace.",
-      "visual": "German diplomats meeting Soviet officials 1917",
-      "keyword": "February 1917"
+      "say": "In 3,956 BBY, the Republic mirrors the Roman Senate, debating war funding like the Punic crisis.",
+      "visual": "roman senate chamber fresco",
+      "keyword": "Roman Senate"
     },
     {
-      "say": "Stalin's envoy, Yakov Sverdlov, met with Prince von Bülow in a dim Moscow tea house, sealing the pact.",
-      "visual": "Moscow tea house 1917 diplomatic meeting",
-      "keyword": "Yakov Sverdlov"
+      "say": "Senators argue over the Jedi Order's expansion, their rhetoric recalling Cato's warnings against Carthage's rise today.",
+      "visual": "cato statue carthage",
+      "keyword": "Cato"
     },
     {
-      "say": "The agreement freed the Eastern Front, allowing Germany to redirect 300,000 troops to the Western trenches.",
-      "visual": "German troop movements map 1917 Western Front",
-      "keyword": "300,000 troops"
+      "say": "The Jedi Council's split mirrors the 241 BC peace treaty, where Rome chose diplomacy over endless war.",
+      "visual": "peace treaty 241 bc roman carthage tablet",
+      "keyword": "241 BC"
     },
     {
-      "say": "On July 12, the secret treaty was signed, yet Allied intelligence intercepted a fragment, sparking suspicion.",
-      "visual": "July 12 1917 treaty signing document",
-      "keyword": "July 12"
+      "say": "When the Sith emerge from the shadows, they echo Hannibal's surprise crossing of the Alps, shocking allies.",
+      "visual": "hannibal crossing alps painting",
+      "keyword": "Hannibal"
     },
     {
-      "say": "British cryptographers at Room 40 decoded the German cipher, revealing the hidden alliance to London.",
-      "visual": "Room 40 cryptographers 1917",
-      "keyword": "Room 40"
+      "say": "The Battle of Malachor V, dated 3,951 BBY, parallels the 216 BC defeat at Cannae, a tactical nightmare.",
+      "visual": "battle of cannae illustration",
+      "keyword": "Cannae"
     },
     {
-      "say": "Prime Minister Lloyd George ordered a swift propaganda surge, dubbing it the 'Eastern Betrayal' to rally public fury.",
-      "visual": "Lloyd George propaganda poster 1917",
-      "keyword": "Lloyd George"
+      "say": "Revan's exile on the hidden world mirrors Scipio Africanus' retreat to Carthage, gathering new allies later.",
+      "visual": "scipio africanus statue carthage",
+      "keyword": "Scipio"
     },
     {
-      "say": "Meanwhile, the Russian army, demoralized, mutinied at the Kerensky Offensive, abandoning the front lines.",
-      "visual": "Kerensky Offensive mutiny 1917",
-      "keyword": "Kerensky Offensive"
+      "say": "The Republic's final victory in 3,950 BBY mirrors Rome's 202 BC triumph at Zama, ending the war forever.",
+      "visual": "battle of zama mosaic",
+      "keyword": "Zama"
     },
     {
-      "say": "The sudden vacuum let the Austro-Hungarian 5th Army capture Krakow, shocking the Allies.",
-      "visual": "Austro-Hungarian troops capture Krakow 1917",
-      "keyword": "Krakow"
+      "say": "Just as Rome built roads to bind conquered lands, KOTOR's star maps link planets for control.",
+      "visual": "roman road network map",
+      "keyword": "Roman roads"
     },
     {
-      "say": "By October, the hidden pact forced the Allies into a costly spring offensive, draining resources.",
-      "visual": "Allied spring offensive October 1917 map",
-      "keyword": "October"
+      "say": "The hidden Sith artifact resembles the Roman fasces, a symbol of authority turned into oppression today.",
+      "visual": "roman fasces symbol",
+      "keyword": "fasces"
     },
     {
-      "say": "History books ignore this covert deal, yet it prolonged the war, costing millions more lives.",
-      "visual": "WWI casualties chart 1917",
-      "keyword": "covert deal"
+      "say": "Thus the game teaches that empires rise and fall by the same political games that toppled Rome.",
+      "visual": "empire rise fall timeline illustration",
+      "keyword": "empire"
     }
   ],
   "timeline": [
     {
-      "year": 1917,
-      "label": "Secret German-Soviet treaty"
+      "year": -241,
+      "label": "Roman-Carthaginian peace"
+    },
+    {
+      "year": -216,
+      "label": "Cannae defeat"
+    },
+    {
+      "year": -202,
+      "label": "Zama victory"
+    },
+    {
+      "year": -3956,
+      "label": "KOTOR start"
+    },
+    {
+      "year": -3951,
+      "label": "Malachor V battle"
+    },
+    {
+      "year": -3950,
+      "label": "Final Republic victory"
     }
   ],
-  "word_count": 170,
-  "duration_seconds": 64.3,
+  "word_count": 199,
+  "duration_seconds": 75.7,
   "target_window": [
     50,
     80
   ],
   "privacy": "private",
   "dry_run": false,
-  "video_id": "yKeBItqoyA8",
-  "youtube_url": "https://youtu.be/yKeBItqoyA8",
-  "studio_url": "https://studio.youtube.com/video/yKeBItqoyA8/edit",
-  "uploaded_at": "2026-12-11T07:03:46.612680+00:00"
+  "video_id": "CP-W2AouuiY",
+  "youtube_url": "https://youtu.be/CP-W2AouuiY",
+  "studio_url": "https://studio.youtube.com/video/CP-W2AouuiY/edit",
+  "uploaded_at": "2026-12-12T07:03:01.419878+00:00"
 }
