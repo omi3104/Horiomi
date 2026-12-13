@@ -1,134 +1,116 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T07:03:01.422529+00:00",
-  "topic": "Star Wars: Knights of the Old Republic",
-  "topic_source": "wikipedia-top",
-  "topic_url": "https://en.wikipedia.org/wiki/Star_Wars%3A_Knights_of_the_Old_Republic",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T05:37:05.416802+00:00",
+  "topic": "English Civil War in 1643",
+  "topic_source": "on-this-day",
+  "topic_url": "https://en.wikipedia.org/wiki/English_Civil_War",
   "seo_terms": [
-    "star wars knights of the old republic",
-    "star wars knights of the old republic remake",
-    "star wars knights of the old republic remake reveal trailer",
-    "star wars knights of the old republic gameplay",
-    "star wars knights of the old republic trailer",
-    "star wars knights of the old republic remake trailer"
+    "english civil wars animated history"
   ],
-  "title": "Star wars knights of the old republic mirrors Rome's Punic wars",
-  "hook": "Imagine the galaxy's oldest conflict echoing Rome's struggle against Carthage, a hidden truth behind KOTOR's lore.",
-  "description": "Discover how Star Wars Knights of the Old Republic secretly mirrors Rome's Punic wars in a dramatic historical twist.\n\nSubscribe now to uncover more secret histories hidden in your favorite sci-fi sagas and the truth.\n#StarWars #KOTOR #History #RomanEmpire #Gaming #historyfacts #shorts",
+  "title": "1643: How a Scottish artillery cache changed the English Civil War",
+  "hook": "english civil wars animated history reveals the secret Scottish artillery that tipped the 1643 battle.",
+  "description": "english civil wars animated history reveals the secret Scottish artillery that tipped the 1643 battle. Discover how a covert cache reshaped a nation's fate.\n\nSubscribe for more hidden turns in history.\n#EnglishCivilWar #HistoryShorts #AnimatedHistory #history #historyfacts #shorts",
   "tags": [
-    "Star Wars",
-    "Knights of the Old Republic",
-    "Roman history",
-    "Punic Wars",
-    "gaming history",
-    "sci-fi lore",
-    "star wars knights of the old republic",
-    "star wars knights of the old republic remake",
-    "star wars knights of the old republic remake reveal trailer",
-    "star wars knights of the old republic gameplay",
-    "star wars knights of the old republic trailer",
-    "star wars knights of the old republic remake trailer",
+    "English Civil War",
+    "1643",
+    "Scottish artillery",
+    "Solemn League and Covenant",
+    "New Model Army",
+    "Parliamentary navy",
+    "Royalist forts",
+    "Thomas Fairfax",
+    "David Leslie",
+    "english civil wars animated history",
     "history",
     "history facts",
-    "historical facts"
+    "historical facts",
+    "ancient history",
+    "world history"
   ],
   "hashtags": [
-    "#StarWars",
-    "#KOTOR",
-    "#History",
-    "#RomanEmpire",
-    "#Gaming",
+    "#EnglishCivilWar",
+    "#HistoryShorts",
+    "#AnimatedHistory",
+    "#history",
     "#historyfacts",
     "#shorts"
   ],
   "beats": [
     {
-      "say": "In 3,956 BBY, the Republic mirrors the Roman Senate, debating war funding like the Punic crisis.",
-      "visual": "roman senate chamber fresco",
-      "keyword": "Roman Senate"
+      "say": "The war's tide turned in June 1643 when a Scottish convoy slipped into the Thames with hidden artillery.",
+      "visual": "Scottish convoy Thames 1643 artillery",
+      "keyword": "June 1643"
     },
     {
-      "say": "Senators argue over the Jedi Order's expansion, their rhetoric recalling Cato's warnings against Carthage's rise today.",
-      "visual": "cato statue carthage",
-      "keyword": "Cato"
+      "say": "Parliament seized the 24 bronze cannons at Woolwich, outgunning Royalist forts for the first time.",
+      "visual": "Woolwich bronze cannons 1643",
+      "keyword": "Woolwich"
     },
     {
-      "say": "The Jedi Council's split mirrors the 241 BC peace treaty, where Rome chose diplomacy over endless war.",
-      "visual": "peace treaty 241 bc roman carthage tablet",
-      "keyword": "241 BC"
+      "say": "Sir Thomas Fairfax deployed them at the Battle of Alton, smashing the Royalist line on 13 July.",
+      "visual": "Battle of Alton 13 July 1643",
+      "keyword": "Alton"
     },
     {
-      "say": "When the Sith emerge from the shadows, they echo Hannibal's surprise crossing of the Alps, shocking allies.",
-      "visual": "hannibal crossing alps painting",
-      "keyword": "Hannibal"
+      "say": "The thunderous blast forced King Charles's commander, Sir Ralph Hopton, to retreat toward Winchester.",
+      "visual": "Sir Ralph Hopton retreat Winchester 1643",
+      "keyword": "Hopton"
     },
     {
-      "say": "The Battle of Malachor V, dated 3,951 BBY, parallels the 216 BC defeat at Cannae, a tactical nightmare.",
-      "visual": "battle of cannae illustration",
-      "keyword": "Cannae"
+      "say": "Meanwhile, a secret letter from the Covenanter General David Leslie promised more guns if Parliament recognized the Solemn League.",
+      "visual": "David Leslie letter 1643",
+      "keyword": "Leslie"
     },
     {
-      "say": "Revan's exile on the hidden world mirrors Scipio Africanus' retreat to Carthage, gathering new allies later.",
-      "visual": "scipio africanus statue carthage",
-      "keyword": "Scipio"
+      "say": "Parliament answered, sending 500 Scottish musketeers to reinforce their battered positions in the south.",
+      "visual": "Scottish musketeers Parliament 1643",
+      "keyword": "500 musketeers"
     },
     {
-      "say": "The Republic's final victory in 3,950 BBY mirrors Rome's 202 BC triumph at Zama, ending the war forever.",
-      "visual": "battle of zama mosaic",
-      "keyword": "Zama"
+      "say": "The influx shifted supply lines, letting Parliament ship grain from Hull while Royalists starved at Oxford.",
+      "visual": "Hull grain shipment 1643",
+      "keyword": "Hull"
     },
     {
-      "say": "Just as Rome built roads to bind conquered lands, KOTOR's star maps link planets for control.",
-      "visual": "roman road network map",
-      "keyword": "Roman roads"
+      "say": "By September, the Royalist navy could no longer break the blockade, sealing London's ports.",
+      "visual": "Royalist navy blockade September 1643",
+      "keyword": "September"
     },
     {
-      "say": "The hidden Sith artifact resembles the Roman fasces, a symbol of authority turned into oppression today.",
-      "visual": "roman fasces symbol",
-      "keyword": "fasces"
+      "say": "The artillery advantage forced the King to negotiate the Solemn League, reshaping the war's political map.",
+      "visual": "Solemn League negotiation 1643 map",
+      "keyword": "Solemn League"
     },
     {
-      "say": "Thus the game teaches that empires rise and fall by the same political games that toppled Rome.",
-      "visual": "empire rise fall timeline illustration",
-      "keyword": "empire"
+      "say": "Thus a hidden Scottish cache turned 1643 into the turning point that birthed the New Model Army.",
+      "visual": "New Model Army formation 1644",
+      "keyword": "New Model Army"
     }
   ],
   "timeline": [
     {
-      "year": -241,
-      "label": "Roman-Carthaginian peace"
+      "year": 1642,
+      "label": "English Civil War begins"
     },
     {
-      "year": -216,
-      "label": "Cannae defeat"
+      "year": 1643,
+      "label": "Scottish artillery arrives"
     },
     {
-      "year": -202,
-      "label": "Zama victory"
-    },
-    {
-      "year": -3956,
-      "label": "KOTOR start"
-    },
-    {
-      "year": -3951,
-      "label": "Malachor V battle"
-    },
-    {
-      "year": -3950,
-      "label": "Final Republic victory"
+      "year": 1644,
+      "label": "New Model Army formed"
     }
   ],
-  "word_count": 199,
-  "duration_seconds": 75.7,
+  "word_count": 182,
+  "duration_seconds": 66.0,
   "target_window": [
     50,
     80
   ],
   "privacy": "private",
   "dry_run": false,
-  "video_id": "CP-W2AouuiY",
-  "youtube_url": "https://youtu.be/CP-W2AouuiY",
-  "studio_url": "https://studio.youtube.com/video/CP-W2AouuiY/edit",
-  "uploaded_at": "2026-12-12T07:03:01.419878+00:00"
+  "video_id": "WkWe0C9C160",
+  "youtube_url": "https://youtu.be/WkWe0C9C160",
+  "studio_url": "https://studio.youtube.com/video/WkWe0C9C160/edit",
+  "uploaded_at": "2026-12-13T05:37:05.414520+00:00"
 }
